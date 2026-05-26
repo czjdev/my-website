@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+  SITE URL: https://czjdev.github.io/my-website/
+  若 GitHub 用户名不同，需在本文件中全文替换该 URL（共出现于 canonical / og:url / og:image / twitter:image / robots.txt / sitemap.xml）
+-->
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CZJ — 个人品牌站</title>
+    <meta name="description" content="CZJ 的个人品牌站。全栈开发者，专注于现代 Web 技术与开发者工具，分享我的项目与作品。" />
+    <meta name="author" content="CZJ" />
+    <meta name="theme-color" content="#0b0a14" />
+    <link rel="canonical" href="https://czjdev.github.io/my-website/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="CZJ — 个人品牌站" />
+    <meta property="og:description" content="CZJ 的个人品牌站。全栈开发者，专注于现代 Web 技术与开发者工具，分享我的项目与作品。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://czjdev.github.io/my-website/" />
+    <meta property="og:image" content="https://czjdev.github.io/my-website/og-image.png" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="CZJ — 个人品牌站" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CZJ — 个人品牌站" />
+    <meta name="twitter:description" content="CZJ 的个人品牌站。全栈开发者，专注于现代 Web 技术与开发者工具，分享我的项目与作品。" />
+    <meta name="twitter:image" content="https://czjdev.github.io/my-website/og-image.png" />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var mode = stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'system';
+          var isDark =
+            mode === 'dark' ||
+            (mode === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {
+          // fallback: leave as light
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
